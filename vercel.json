@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm --prefix saikat install",
+  "buildCommand": "npm --prefix saikat run build",
+  "outputDirectory": "saikat/dist"
+}
