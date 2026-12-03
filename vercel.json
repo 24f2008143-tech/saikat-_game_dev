@@ -1,5 +1,5 @@
 {
-  "installCommand": "npm --prefix saikat install",
+  "installCommand": "npm --prefix saikat install --legacy-peer-deps",
   "buildCommand": "npm --prefix saikat run build",
   "outputDirectory": "saikat/dist"
 }
